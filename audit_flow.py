@@ -1,20 +1,3 @@
-"""Data-integrity audit (Section 3.1 and Supporting Information Table S11).
-
-Compares the earlier version of the dataset with the analysis version and prints every
-figure of Table S11 with its numerator and denominator.
-
-The earlier version is not distributed, so this script runs only where all three files are
-available:
-
-    python audit_flow.py EARLIER.csv EARLIER_WITH_IDS.sav ANALYSIS_VERSION.xlsx
-
-EARLIER.csv              earlier version: binary undernutrition label ("Result") and
-                         categorical Z-score labels
-EARLIER_WITH_IDS.sav     the same records in the same order, with record identifiers ("ID")
-ANALYSIS_VERSION.xlsx    analysis version: continuous Z-scores and record identifiers
-
-Extra packages: pyreadstat (for the .sav file) and openpyxl (for the .xlsx file).
-"""
 import sys, logging
 from decimal import Decimal
 import numpy as np
