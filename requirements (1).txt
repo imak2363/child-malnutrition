@@ -1,0 +1,15 @@
+# Python 3.12.3
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+statsmodels==0.14.6
+shap==0.52.0
+matplotlib==3.11.2
+six
+setuptools
+jupyter
+# pygrowup 0.8.2 must be installed separately after the packages above:
+#   pip install --no-build-isolation pygrowup==0.8.2
+# For audit_flow.py only:
+#   pip install pyreadstat openpyxl
