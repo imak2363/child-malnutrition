@@ -4,7 +4,7 @@ Code for the article "Weight, height, and WHO Z-scores as predictors of MUAC-def
 
 ## Contents
 
-- `Malnutrition_Full_Analysis_Revised_R2.ipynb`: the full analysis, already executed. It reproduces every computed table and figure in the article (Tables 1 to 7, Figures 1 to 5) and the Supporting Information (Tables S1, S4 to S10, S13 and S14; Figures S1, S5 and S6), together with the sensitivity analyses reported in the text.
+- `Malnutrition Full Analysis Revised R2.ipynb`: the full analysis, already executed. It reproduces every computed table and figure in the article (Tables 1 to 7, Figures 1 to 5) and the Supporting Information (Tables S1, S4 to S10, S13 and S14; Figures S1, S5 and S6), together with the sensitivity analyses reported in the text.
 - `audit_flow.py`: the data-integrity audit (Section 3.1, Table S11 and Table S12). It compares the analysis dataset with an earlier version that is not distributed, so it runs only where those files are available.
 - `export_models.py`: fits the seven Set C models on the training set and saves them, with their classification thresholds, for the prototype application. The saved models are the ones evaluated in the article.
 - `requirements.txt`: the exact package versions used.
